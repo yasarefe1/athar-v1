@@ -1,5 +1,5 @@
 ---
-pretty_name: HistFail-2.5K & HistFailBench v2.0
+pretty_name: Athar v1 (Historical Failed Science Experiments & Visual-Moat Benchmark)
 license: cc-by-4.0
 task_categories:
   - question-answering
@@ -22,13 +22,15 @@ size_categories:
   - 1K<n<10K
 ---
 
-# HistFail: Historical Failed Science Experiments & Visual-Moat Benchmark (2,464 Rows)
+# Athar v1: Historical Failed Science Experiments & Visual-Moat Benchmark (2,464 Rows)
+
+*Athar* (أثر — "trace / remnant"): recovering the lost traces of failed scientific experiments before they disappear.
 
 Most public scientific training data suffers from severe survivorship bias: published papers mostly report experiments that worked, while failed experiments, boundary limits, and negative runs sit buried inside old scanned technical reports and physical books where standard OCR breaks.
 
 When frontier LLMs are evaluated blind on pre-1989 experimental setups before the outcome is revealed, they suffer from massive **false optimism** — predicting that **88.8% to 93.8% of real historical hardware/science failures actually succeeded**.
 
-**HistFail** is an open, provenance-verified release of **2,464 structured historical experimental records** across three splits, plus **26 original US Federal Government public-domain scanned table/curve pages (`17 U.S.C. § 105`)** where standard text extraction fails.
+**Athar v1** is an open, provenance-verified release of **2,464 structured historical experimental records** across three splits, plus **26 original US Federal Government public-domain scanned table/curve pages (`17 U.S.C. § 105`)** where standard text extraction fails.
 
 ![HistFailBench v2.0 Blind Model Audit](figures/histfail_v2_models_compare.png)
 
@@ -104,10 +106,10 @@ I am currently expanding this work into **offline-only physical science books** 
 ## Citation
 
 ```bibtex
-@dataset{yasar2026histfail,
+@dataset{yasar2026athar,
   author       = {Yasar, Yunus Efe},
-  title        = {HistFail: Historical Failed Science Experiments and Visual-Moat Benchmark},
+  title        = {Athar v1: Historical Failed Science Experiments and Visual-Moat Benchmark},
   year         = {2026},
-  url          = {https://github.com/yasarefe1/histfail-bench}
+  url          = {https://github.com/yasarefe1/athar-v1}
 }
 ```
