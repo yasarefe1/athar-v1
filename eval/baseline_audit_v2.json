@@ -1,0 +1,221 @@
+{
+  "benchmark_file": "histfail_bench_v2.jsonl",
+  "n_items": 160,
+  "class_balance": {
+    "FAILED": 80,
+    "SUCCEEDED": 80
+  },
+  "slice_counts": {
+    "quant_hard": 39,
+    "grey_lit": 127
+  },
+  "lexical_log_odds_audit": {
+    "top_succeeded_skewed": [
+      {
+        "token": "residual",
+        "failed": 0,
+        "succeeded": 5
+      },
+      {
+        "token": "designed",
+        "failed": 2,
+        "succeeded": 10
+      },
+      {
+        "token": "free",
+        "failed": 1,
+        "succeeded": 6
+      },
+      {
+        "token": "polymerization",
+        "failed": 1,
+        "succeeded": 6
+      },
+      {
+        "token": "described",
+        "failed": 2,
+        "succeeded": 9
+      },
+      {
+        "token": "having",
+        "failed": 1,
+        "succeeded": 5
+      },
+      {
+        "token": "presented",
+        "failed": 2,
+        "succeeded": 8
+      },
+      {
+        "token": "scale",
+        "failed": 2,
+        "succeeded": 8
+      }
+    ],
+    "top_failed_skewed": [
+      {
+        "token": "effects",
+        "failed": 14,
+        "succeeded": 1
+      },
+      {
+        "token": "softening",
+        "failed": 5,
+        "succeeded": 0
+      },
+      {
+        "token": "respectively",
+        "failed": 5,
+        "succeeded": 0
+      },
+      {
+        "token": "molybdenum",
+        "failed": 5,
+        "succeeded": 0
+      },
+      {
+        "token": "alloy_softening",
+        "failed": 5,
+        "succeeded": 0
+      },
+      {
+        "token": "400",
+        "failed": 5,
+        "succeeded": 0
+      },
+      {
+        "token": "well",
+        "failed": 8,
+        "succeeded": 1
+      },
+      {
+        "token": "determined",
+        "failed": 8,
+        "succeeded": 1
+      }
+    ]
+  },
+  "baselines": {
+    "majority_class": {
+      "n_items": 160,
+      "binary_outcome_accuracy": 0.5,
+      "macro_f1": 0.3333,
+      "brier_score_lower_better": 0.25,
+      "ece_10bin_lower_better": 0.0,
+      "failed_precision": 0.5,
+      "failed_recall": 1.0,
+      "succeeded_precision": 0.0,
+      "succeeded_recall": 0.0,
+      "over_skepticism_rate_fp": 1.0,
+      "false_optimism_rate_fn": 0.0,
+      "unified_7way_accuracy": 0.1313,
+      "failure_mode_6way_acc_on_failed": 0.2625,
+      "slice_quant_hard_acc": 0.4872,
+      "slice_grey_lit_acc": 0.4803,
+      "confusion_binary": {
+        "tp_failed": 80,
+        "fp_failed": 80,
+        "tn_succeeded": 0,
+        "fn_succeeded": 0
+      }
+    },
+    "uniform_random_20seeds": {
+      "binary_outcome_accuracy": 0.5006,
+      "unified_7way_accuracy": 0.2913,
+      "failure_mode_6way_acc_on_failed": 0.075,
+      "brier_score_lower_better": 0.25
+    },
+    "domain_prior_5cv": {
+      "n_items": 160,
+      "binary_outcome_accuracy": 0.325,
+      "macro_f1": 0.3224,
+      "brier_score_lower_better": 0.25,
+      "ece_10bin_lower_better": 0.175,
+      "failed_precision": 0.3444,
+      "failed_recall": 0.3875,
+      "succeeded_precision": 0.3,
+      "succeeded_recall": 0.2625,
+      "over_skepticism_rate_fp": 0.7375,
+      "false_optimism_rate_fn": 0.6125,
+      "unified_7way_accuracy": 0.1875,
+      "failure_mode_6way_acc_on_failed": 0.1125,
+      "slice_quant_hard_acc": 0.4359,
+      "slice_grey_lit_acc": 0.3386,
+      "confusion_binary": {
+        "tp_failed": 31,
+        "fp_failed": 59,
+        "tn_succeeded": 21,
+        "fn_succeeded": 49
+      }
+    },
+    "setup_length_stump_5cv": {
+      "n_items": 160,
+      "binary_outcome_accuracy": 0.5188,
+      "macro_f1": 0.5145,
+      "brier_score_lower_better": 0.25,
+      "ece_10bin_lower_better": 0.0188,
+      "failed_precision": 0.5231,
+      "failed_recall": 0.425,
+      "succeeded_precision": 0.5158,
+      "succeeded_recall": 0.6125,
+      "over_skepticism_rate_fp": 0.3875,
+      "false_optimism_rate_fn": 0.575,
+      "unified_7way_accuracy": 0.3563,
+      "failure_mode_6way_acc_on_failed": 0.1,
+      "slice_quant_hard_acc": 0.6923,
+      "slice_grey_lit_acc": 0.5039,
+      "confusion_binary": {
+        "tp_failed": 34,
+        "fp_failed": 31,
+        "tn_succeeded": 49,
+        "fn_succeeded": 46
+      }
+    },
+    "publication_year_stump_5cv": {
+      "n_items": 160,
+      "binary_outcome_accuracy": 0.4313,
+      "macro_f1": 0.431,
+      "brier_score_lower_better": 0.25,
+      "ece_10bin_lower_better": 0.0687,
+      "failed_precision": 0.4337,
+      "failed_recall": 0.45,
+      "succeeded_precision": 0.4286,
+      "succeeded_recall": 0.4125,
+      "over_skepticism_rate_fp": 0.5875,
+      "false_optimism_rate_fn": 0.55,
+      "unified_7way_accuracy": 0.2687,
+      "failure_mode_6way_acc_on_failed": 0.125,
+      "slice_quant_hard_acc": 0.5128,
+      "slice_grey_lit_acc": 0.4173,
+      "confusion_binary": {
+        "tp_failed": 36,
+        "fp_failed": 47,
+        "tn_succeeded": 33,
+        "fn_succeeded": 44
+      }
+    },
+    "tfidf_ngram_naive_bayes_5cv": {
+      "n_items": 160,
+      "binary_outcome_accuracy": 0.6375,
+      "macro_f1": 0.6277,
+      "brier_score_lower_better": 0.25,
+      "ece_10bin_lower_better": 0.1375,
+      "failed_precision": 0.7037,
+      "failed_recall": 0.475,
+      "succeeded_precision": 0.6038,
+      "succeeded_recall": 0.8,
+      "over_skepticism_rate_fp": 0.2,
+      "false_optimism_rate_fn": 0.525,
+      "unified_7way_accuracy": 0.4562,
+      "failure_mode_6way_acc_on_failed": 0.1125,
+      "slice_quant_hard_acc": 0.7949,
+      "slice_grey_lit_acc": 0.622,
+      "confusion_binary": {
+        "tp_failed": 38,
+        "fp_failed": 16,
+        "tn_succeeded": 64,
+        "fn_succeeded": 42
+      }
+    }
+  }
+}

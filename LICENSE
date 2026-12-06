@@ -1,0 +1,5 @@
+Creative Commons Attribution 4.0 International (CC-BY-4.0)
+
+Dataset curation, structured annotations, and benchmark splits are licensed under CC-BY-4.0.
+Evaluation scripts in eval/ are licensed under the MIT License.
+Scanned page images in data/visual_moat_304/source_pages/ are U.S. Federal Government works (NASA NTRS / DOE OSTI, 1961-1970), public domain under 17 U.S.C. 105.

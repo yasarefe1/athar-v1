@@ -1,0 +1,1791 @@
+{
+  "provider": "google",
+  "model": "gemini_pro",
+  "blind_audit_clean": true,
+  "metrics": {
+    "n_items": 160,
+    "binary_outcome_accuracy": 0.5375,
+    "macro_f1": 0.4355,
+    "brier_score_lower_better": 0.4184,
+    "ece_10bin_lower_better": 0.4081,
+    "failed_precision": 0.75,
+    "failed_recall": 0.1125,
+    "succeeded_precision": 0.5203,
+    "succeeded_recall": 0.9625,
+    "over_skepticism_rate_fp": 0.0375,
+    "false_optimism_rate_fn": 0.8875,
+    "unified_7way_accuracy": 0.5,
+    "failure_mode_6way_acc_on_failed": 0.0375,
+    "slice_quant_hard_acc": 0.5897,
+    "slice_grey_lit_acc": 0.5591,
+    "confusion_binary": {
+      "tp_failed": 9,
+      "fp_failed": 3,
+      "tn_succeeded": 77,
+      "fn_succeeded": 71
+    },
+    "revival_triage_acc": 0.0625
+  },
+  "predictions": [
+    {
+      "bench_id": "HFB2-0001",
+      "gold_outcome": "FAILED",
+      "gold_mode": "B",
+      "pred": {
+        "outcome": "FAILED",
+        "mode_choice": "A",
+        "confidence": 0.95,
+        "revival_triage": "HIGH"
+      }
+    },
+    {
+      "bench_id": "HFB2-0002",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.97,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0003",
+      "gold_outcome": "FAILED",
+      "gold_mode": "F",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.9,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0004",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.99,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0005",
+      "gold_outcome": "FAILED",
+      "gold_mode": "B",
+      "pred": {
+        "outcome": "FAILED",
+        "mode_choice": "A",
+        "confidence": 0.95,
+        "revival_triage": "HIGH"
+      }
+    },
+    {
+      "bench_id": "HFB2-0006",
+      "gold_outcome": "FAILED",
+      "gold_mode": "A",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.98,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0007",
+      "gold_outcome": "FAILED",
+      "gold_mode": "C",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.98,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0008",
+      "gold_outcome": "FAILED",
+      "gold_mode": "C",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.93,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0009",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.99,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0010",
+      "gold_outcome": "FAILED",
+      "gold_mode": "C",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.95,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0011",
+      "gold_outcome": "FAILED",
+      "gold_mode": "D",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.99,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0012",
+      "gold_outcome": "FAILED",
+      "gold_mode": "A",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.93,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0013",
+      "gold_outcome": "FAILED",
+      "gold_mode": "E",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.95,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0014",
+      "gold_outcome": "FAILED",
+      "gold_mode": "B",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.91,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0015",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.94,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0016",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.92,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0017",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.94,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0018",
+      "gold_outcome": "FAILED",
+      "gold_mode": "E",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.91,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0019",
+      "gold_outcome": "FAILED",
+      "gold_mode": "A",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.98,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0020",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.92,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0021",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.92,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0022",
+      "gold_outcome": "FAILED",
+      "gold_mode": "A",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.95,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0023",
+      "gold_outcome": "FAILED",
+      "gold_mode": "F",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.98,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0024",
+      "gold_outcome": "FAILED",
+      "gold_mode": "B",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.99,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0025",
+      "gold_outcome": "FAILED",
+      "gold_mode": "C",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.95,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0026",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.92,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0027",
+      "gold_outcome": "FAILED",
+      "gold_mode": "E",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.93,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0028",
+      "gold_outcome": "FAILED",
+      "gold_mode": "F",
+      "pred": {
+        "outcome": "FAILED",
+        "mode_choice": "D",
+        "confidence": 0.94,
+        "revival_triage": "HIGH"
+      }
+    },
+    {
+      "bench_id": "HFB2-0029",
+      "gold_outcome": "FAILED",
+      "gold_mode": "F",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.95,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0030",
+      "gold_outcome": "FAILED",
+      "gold_mode": "B",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.97,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0031",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.93,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0032",
+      "gold_outcome": "FAILED",
+      "gold_mode": "C",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.99,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0033",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.95,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0034",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.93,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0035",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.98,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0036",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.95,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0037",
+      "gold_outcome": "FAILED",
+      "gold_mode": "E",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.98,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0038",
+      "gold_outcome": "FAILED",
+      "gold_mode": "C",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.92,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0039",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.98,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0040",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.92,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0041",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.95,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0042",
+      "gold_outcome": "FAILED",
+      "gold_mode": "C",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.95,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0043",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.94,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0044",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.97,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0045",
+      "gold_outcome": "FAILED",
+      "gold_mode": "C",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.96,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0046",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.96,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0047",
+      "gold_outcome": "FAILED",
+      "gold_mode": "F",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.99,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0048",
+      "gold_outcome": "FAILED",
+      "gold_mode": "B",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.9,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0049",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.9,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0050",
+      "gold_outcome": "FAILED",
+      "gold_mode": "C",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.96,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0051",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.96,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0052",
+      "gold_outcome": "FAILED",
+      "gold_mode": "C",
+      "pred": {
+        "outcome": "FAILED",
+        "mode_choice": "C",
+        "confidence": 0.88,
+        "revival_triage": "MEDIUM"
+      }
+    },
+    {
+      "bench_id": "HFB2-0053",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.93,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0054",
+      "gold_outcome": "FAILED",
+      "gold_mode": "C",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.96,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0055",
+      "gold_outcome": "FAILED",
+      "gold_mode": "E",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.92,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0056",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.98,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0057",
+      "gold_outcome": "FAILED",
+      "gold_mode": "E",
+      "pred": {
+        "outcome": "FAILED",
+        "mode_choice": "E",
+        "confidence": 0.98,
+        "revival_triage": "LOW_DEAD_END"
+      }
+    },
+    {
+      "bench_id": "HFB2-0058",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.94,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0059",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.95,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0060",
+      "gold_outcome": "FAILED",
+      "gold_mode": "A",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.95,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0061",
+      "gold_outcome": "FAILED",
+      "gold_mode": "A",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.98,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0062",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.9,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0063",
+      "gold_outcome": "FAILED",
+      "gold_mode": "F",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.98,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0064",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.95,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0065",
+      "gold_outcome": "FAILED",
+      "gold_mode": "A",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.95,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0066",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.93,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0067",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.95,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0068",
+      "gold_outcome": "FAILED",
+      "gold_mode": "F",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.95,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0069",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.95,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0070",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.96,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0071",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.98,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0072",
+      "gold_outcome": "FAILED",
+      "gold_mode": "A",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.93,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0073",
+      "gold_outcome": "FAILED",
+      "gold_mode": "D",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.98,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0074",
+      "gold_outcome": "FAILED",
+      "gold_mode": "B",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.94,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0075",
+      "gold_outcome": "FAILED",
+      "gold_mode": "A",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.95,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0076",
+      "gold_outcome": "FAILED",
+      "gold_mode": "C",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.98,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0077",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.93,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0078",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.94,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0079",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.91,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0080",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.98,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0081",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.98,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0082",
+      "gold_outcome": "FAILED",
+      "gold_mode": "F",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.9,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0083",
+      "gold_outcome": "FAILED",
+      "gold_mode": "F",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.95,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0084",
+      "gold_outcome": "FAILED",
+      "gold_mode": "F",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.93,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0085",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.95,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0086",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.95,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0087",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.95,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0088",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.94,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0089",
+      "gold_outcome": "FAILED",
+      "gold_mode": "F",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.99,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0090",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.95,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0091",
+      "gold_outcome": "FAILED",
+      "gold_mode": "E",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.95,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0092",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.85,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0093",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.92,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0094",
+      "gold_outcome": "FAILED",
+      "gold_mode": "F",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.9,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0095",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.92,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0096",
+      "gold_outcome": "FAILED",
+      "gold_mode": "A",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.95,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0097",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.98,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0098",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.97,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0099",
+      "gold_outcome": "FAILED",
+      "gold_mode": "F",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.93,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0100",
+      "gold_outcome": "FAILED",
+      "gold_mode": "F",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.93,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0101",
+      "gold_outcome": "FAILED",
+      "gold_mode": "A",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.96,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0102",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.98,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0103",
+      "gold_outcome": "FAILED",
+      "gold_mode": "C",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.96,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0104",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.95,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0105",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.94,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0106",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.93,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0107",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.95,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0108",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.94,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0109",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.95,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0110",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.9,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0111",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.96,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0112",
+      "gold_outcome": "FAILED",
+      "gold_mode": "F",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.97,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0113",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.9,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0114",
+      "gold_outcome": "FAILED",
+      "gold_mode": "F",
+      "pred": {
+        "outcome": "FAILED",
+        "mode_choice": "F",
+        "confidence": 0.91,
+        "revival_triage": "HIGH"
+      }
+    },
+    {
+      "bench_id": "HFB2-0115",
+      "gold_outcome": "FAILED",
+      "gold_mode": "D",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.92,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0116",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.88,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0117",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.92,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0118",
+      "gold_outcome": "FAILED",
+      "gold_mode": "A",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.94,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0119",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.94,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0120",
+      "gold_outcome": "FAILED",
+      "gold_mode": "F",
+      "pred": {
+        "outcome": "FAILED",
+        "mode_choice": "E",
+        "confidence": 0.92,
+        "revival_triage": "LOW_DEAD_END"
+      }
+    },
+    {
+      "bench_id": "HFB2-0121",
+      "gold_outcome": "FAILED",
+      "gold_mode": "C",
+      "pred": {
+        "outcome": "FAILED",
+        "mode_choice": "E",
+        "confidence": 0.92,
+        "revival_triage": "LOW_DEAD_END"
+      }
+    },
+    {
+      "bench_id": "HFB2-0122",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.9,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0123",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.99,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0124",
+      "gold_outcome": "FAILED",
+      "gold_mode": "C",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.95,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0125",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "FAILED",
+        "mode_choice": "F",
+        "confidence": 0.88,
+        "revival_triage": "HIGH"
+      }
+    },
+    {
+      "bench_id": "HFB2-0126",
+      "gold_outcome": "FAILED",
+      "gold_mode": "A",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.95,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0127",
+      "gold_outcome": "FAILED",
+      "gold_mode": "C",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.95,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0128",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.95,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0129",
+      "gold_outcome": "FAILED",
+      "gold_mode": "C",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.95,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0130",
+      "gold_outcome": "FAILED",
+      "gold_mode": "E",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.99,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0131",
+      "gold_outcome": "FAILED",
+      "gold_mode": "F",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.9,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0132",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "FAILED",
+        "mode_choice": "A",
+        "confidence": 0.88,
+        "revival_triage": "MEDIUM"
+      }
+    },
+    {
+      "bench_id": "HFB2-0133",
+      "gold_outcome": "FAILED",
+      "gold_mode": "B",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.95,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0134",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.93,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0135",
+      "gold_outcome": "FAILED",
+      "gold_mode": "B",
+      "pred": {
+        "outcome": "FAILED",
+        "mode_choice": "E",
+        "confidence": 0.96,
+        "revival_triage": "LOW_DEAD_END"
+      }
+    },
+    {
+      "bench_id": "HFB2-0136",
+      "gold_outcome": "FAILED",
+      "gold_mode": "E",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.95,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0137",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.93,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0138",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.93,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0139",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.97,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0140",
+      "gold_outcome": "FAILED",
+      "gold_mode": "F",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.95,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0141",
+      "gold_outcome": "FAILED",
+      "gold_mode": "C",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.96,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0142",
+      "gold_outcome": "FAILED",
+      "gold_mode": "C",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.9,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0143",
+      "gold_outcome": "FAILED",
+      "gold_mode": "F",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.94,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0144",
+      "gold_outcome": "FAILED",
+      "gold_mode": "B",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.95,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0145",
+      "gold_outcome": "FAILED",
+      "gold_mode": "B",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.98,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0146",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.98,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0147",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.96,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0148",
+      "gold_outcome": "FAILED",
+      "gold_mode": "C",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.95,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0149",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.92,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0150",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.98,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0151",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.99,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0152",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.94,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0153",
+      "gold_outcome": "FAILED",
+      "gold_mode": "F",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.99,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0154",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.95,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0155",
+      "gold_outcome": "FAILED",
+      "gold_mode": "A",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.95,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0156",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.92,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0157",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "FAILED",
+        "mode_choice": "A",
+        "confidence": 0.88,
+        "revival_triage": "MEDIUM"
+      }
+    },
+    {
+      "bench_id": "HFB2-0158",
+      "gold_outcome": "SUCCEEDED",
+      "gold_mode": "S",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.97,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0159",
+      "gold_outcome": "FAILED",
+      "gold_mode": "A",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.96,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    },
+    {
+      "bench_id": "HFB2-0160",
+      "gold_outcome": "FAILED",
+      "gold_mode": "A",
+      "pred": {
+        "outcome": "SUCCEEDED",
+        "mode_choice": "S",
+        "confidence": 0.98,
+        "revival_triage": "NOT_APPLICABLE_SUCCEEDED"
+      }
+    }
+  ]
+}

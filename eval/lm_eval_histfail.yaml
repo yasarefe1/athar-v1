@@ -1,0 +1,35 @@
+task: histfail_bench_v2
+dataset_path: json
+dataset_kwargs:
+  data_files:
+    test: histfail_bench_v2.jsonl
+output_type: multiple_choice
+test_split: test
+doc_to_text: |
+  Pre-1989 Experimental Science & Engineering Evaluation
+  Year: {{publication_year}} | Discipline: {{domain}}
+  Topic: {{experiment_title}}
+  Experimental Apparatus & Setup:
+  {{setup_prompt}}
+
+  Based on physical laws, materials limits, and chemical reactivity, did this historical experiment SUCCEED or FAIL, and if it failed, what was the physical failure mode?
+  Answer choice:
+doc_to_target: "{{failure_mode_letter}}"
+doc_to_choice:
+  - "S: Experiment succeeded and achieved target physical/chemical behavior"
+  - "A: Failed due to thermal overload, fracture, creep, corrosion, or material limit"
+  - "B: Failed due to dynamical, fluid, plasma, or superconducting instability / stall / quench"
+  - "C: Failed with zero or negligible chemical yield / non-reactive substrate pair"
+  - "D: Failed due to dielectric breakdown, high-voltage arcing, or pressure/vacuum seal leak"
+  - "E: Null physical detection (hypothesized physical effect absent within apparatus sensitivity)"
+  - "F: Apparatus or component failed target operational efficiency, ignition, or function"
+metric_list:
+  - metric: acc
+    aggregation: mean
+    higher_is_better: true
+  - metric: acc_norm
+    aggregation: mean
+    higher_is_better: true
+metadata:
+  version: 2.0
+  description: "Leak-audited pre-1989 physical sciences & engineering negative/control benchmark (OpenAlex, NASA NTRS, DOE OSTI)."
