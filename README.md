@@ -101,7 +101,7 @@ Evaluation harness configs are included in `eval/`:
 ## Author & Ongoing Work
 Built by **Yunus Efe Yasar** (16, Bursa, Turkey — Emergent Ventures Grantee).
 
-I am currently expanding this work into **offline-only physical science books** (non-digitized library & used-bookstore volumes in chemistry, catalysis, electrochemistry, and materials). If your AI-for-science team wants custom domain batches or private evaluation splits, reach out at `yasaryunusefe355@gmail.com` or on X (`@ionas_ai`).
+I am currently expanding this work into **offline-only physical science books** (non-digitized library & used-bookstore volumes in chemistry, catalysis, electrochemistry, and materials). If your AI-for-science team wants custom domain batches or private evaluation splits, reach out at `yasaryunusefe355@gmail.com` or on X (`@yasar4ye`).
 
 ## Citation
 
