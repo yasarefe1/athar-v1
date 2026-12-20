@@ -1,0 +1,945 @@
+{
+  "dataset": "athar-failbench-v2",
+  "n_records": 328,
+  "task1_ocr_baseline": {
+    "engine": "tesseract-5 (oem=1, psm=6, pol/eng)",
+    "overall": {
+      "n": 328,
+      "n_molecular": 278,
+      "outcome_token_hit_rate": 0.9482,
+      "same_line_entry_outcome_rate": 0.814,
+      "canonical_smiles_recovery_rate": 0.0,
+      "end_to_end_exact_match": 0.0122
+    },
+    "by_extraction_difficulty": {
+      "born_digital_2d_scheme": {
+        "n": 112,
+        "n_molecular": 112,
+        "outcome_token_hit_rate": 0.9911,
+        "same_line_entry_outcome_rate": 0.9018,
+        "canonical_smiles_recovery_rate": 0.0,
+        "end_to_end_exact_match": 0.0
+      },
+      "archival_scan": {
+        "n": 216,
+        "n_molecular": 166,
+        "outcome_token_hit_rate": 0.9259,
+        "same_line_entry_outcome_rate": 0.7685,
+        "canonical_smiles_recovery_rate": 0.0,
+        "end_to_end_exact_match": 0.0185
+      }
+    },
+    "by_domain": {
+      "catalysis": {
+        "n": 80,
+        "n_molecular": 80,
+        "outcome_token_hit_rate": 1.0,
+        "same_line_entry_outcome_rate": 0.975,
+        "canonical_smiles_recovery_rate": 0.0,
+        "end_to_end_exact_match": 0.0
+      },
+      "organic_synthesis": {
+        "n": 44,
+        "n_molecular": 44,
+        "outcome_token_hit_rate": 1.0,
+        "same_line_entry_outcome_rate": 0.8636,
+        "canonical_smiles_recovery_rate": 0.0,
+        "end_to_end_exact_match": 0.0
+      },
+      "medicinal_chemistry": {
+        "n": 54,
+        "n_molecular": 54,
+        "outcome_token_hit_rate": 0.8148,
+        "same_line_entry_outcome_rate": 0.7407,
+        "canonical_smiles_recovery_rate": 0.0,
+        "end_to_end_exact_match": 0.0
+      },
+      "supramolecular_chemistry": {
+        "n": 14,
+        "n_molecular": 14,
+        "outcome_token_hit_rate": 0.9286,
+        "same_line_entry_outcome_rate": 0.7143,
+        "canonical_smiles_recovery_rate": 0.0,
+        "end_to_end_exact_match": 0.0
+      },
+      "materials_metallurgy": {
+        "n": 16,
+        "n_molecular": 0,
+        "outcome_token_hit_rate": 1.0,
+        "same_line_entry_outcome_rate": 0.75,
+        "canonical_smiles_recovery_rate": null,
+        "end_to_end_exact_match": 0.0
+      },
+      "antibiotics_microbiology": {
+        "n": 28,
+        "n_molecular": 28,
+        "outcome_token_hit_rate": 1.0,
+        "same_line_entry_outcome_rate": 0.9286,
+        "canonical_smiles_recovery_rate": 0.0,
+        "end_to_end_exact_match": 0.0
+      },
+      "biochemistry_peptides": {
+        "n": 26,
+        "n_molecular": 26,
+        "outcome_token_hit_rate": 0.9231,
+        "same_line_entry_outcome_rate": 0.9231,
+        "canonical_smiles_recovery_rate": 0.0,
+        "end_to_end_exact_match": 0.0
+      },
+      "biochemistry_enzymology": {
+        "n": 20,
+        "n_molecular": 20,
+        "outcome_token_hit_rate": 0.95,
+        "same_line_entry_outcome_rate": 0.3,
+        "canonical_smiles_recovery_rate": 0.0,
+        "end_to_end_exact_match": 0.0
+      },
+      "corrosion_engineering": {
+        "n": 28,
+        "n_molecular": 0,
+        "outcome_token_hit_rate": 0.8929,
+        "same_line_entry_outcome_rate": 0.8929,
+        "canonical_smiles_recovery_rate": null,
+        "end_to_end_exact_match": 0.0
+      },
+      "polymer_chemistry": {
+        "n": 12,
+        "n_molecular": 12,
+        "outcome_token_hit_rate": 1.0,
+        "same_line_entry_outcome_rate": 0.3333,
+        "canonical_smiles_recovery_rate": 0.0,
+        "end_to_end_exact_match": 0.0
+      },
+      "electrochemistry_batteries": {
+        "n": 6,
+        "n_molecular": 0,
+        "outcome_token_hit_rate": 1.0,
+        "same_line_entry_outcome_rate": 0.6667,
+        "canonical_smiles_recovery_rate": null,
+        "end_to_end_exact_match": 0.6667
+      }
+    },
+    "by_source": {
+      "weglarz": {
+        "n": 80,
+        "n_molecular": 80,
+        "outcome_token_hit_rate": 1.0,
+        "same_line_entry_outcome_rate": 0.975,
+        "canonical_smiles_recovery_rate": 0.0,
+        "end_to_end_exact_match": 0.0
+      },
+      "podraza": {
+        "n": 26,
+        "n_molecular": 26,
+        "outcome_token_hit_rate": 1.0,
+        "same_line_entry_outcome_rate": 0.9615,
+        "canonical_smiles_recovery_rate": 0.0,
+        "end_to_end_exact_match": 0.0
+      },
+      "phtha": {
+        "n": 20,
+        "n_molecular": 20,
+        "outcome_token_hit_rate": 0.85,
+        "same_line_entry_outcome_rate": 0.8,
+        "canonical_smiles_recovery_rate": 0.0,
+        "end_to_end_exact_match": 0.0
+      },
+      "brzes": {
+        "n": 18,
+        "n_molecular": 18,
+        "outcome_token_hit_rate": 1.0,
+        "same_line_entry_outcome_rate": 0.7222,
+        "canonical_smiles_recovery_rate": 0.0,
+        "end_to_end_exact_match": 0.0
+      },
+      "pikus": {
+        "n": 14,
+        "n_molecular": 14,
+        "outcome_token_hit_rate": 0.9286,
+        "same_line_entry_outcome_rate": 0.7143,
+        "canonical_smiles_recovery_rate": 0.0,
+        "end_to_end_exact_match": 0.0
+      },
+      "japan": {
+        "n": 4,
+        "n_molecular": 0,
+        "outcome_token_hit_rate": 1.0,
+        "same_line_entry_outcome_rate": 0.25,
+        "canonical_smiles_recovery_rate": null,
+        "end_to_end_exact_match": 0.0
+      },
+      "pleuro": {
+        "n": 28,
+        "n_molecular": 28,
+        "outcome_token_hit_rate": 1.0,
+        "same_line_entry_outcome_rate": 0.9286,
+        "canonical_smiles_recovery_rate": 0.0,
+        "end_to_end_exact_match": 0.0
+      },
+      "diuretic": {
+        "n": 28,
+        "n_molecular": 28,
+        "outcome_token_hit_rate": 0.75,
+        "same_line_entry_outcome_rate": 0.6429,
+        "canonical_smiles_recovery_rate": 0.0,
+        "end_to_end_exact_match": 0.0
+      },
+      "thiadiaz": {
+        "n": 6,
+        "n_molecular": 6,
+        "outcome_token_hit_rate": 1.0,
+        "same_line_entry_outcome_rate": 1.0,
+        "canonical_smiles_recovery_rate": 0.0,
+        "end_to_end_exact_match": 0.0
+      },
+      "acepep": {
+        "n": 26,
+        "n_molecular": 26,
+        "outcome_token_hit_rate": 0.9231,
+        "same_line_entry_outcome_rate": 0.9231,
+        "canonical_smiles_recovery_rate": 0.0,
+        "end_to_end_exact_match": 0.0
+      },
+      "e64papain": {
+        "n": 20,
+        "n_molecular": 20,
+        "outcome_token_hit_rate": 0.95,
+        "same_line_entry_outcome_rate": 0.3,
+        "canonical_smiles_recovery_rate": 0.0,
+        "end_to_end_exact_match": 0.0
+      },
+      "scc1971": {
+        "n": 28,
+        "n_molecular": 0,
+        "outcome_token_hit_rate": 0.8929,
+        "same_line_entry_outcome_rate": 0.8929,
+        "canonical_smiles_recovery_rate": null,
+        "end_to_end_exact_match": 0.0
+      },
+      "weld13cr": {
+        "n": 12,
+        "n_molecular": 0,
+        "outcome_token_hit_rate": 1.0,
+        "same_line_entry_outcome_rate": 0.9167,
+        "canonical_smiles_recovery_rate": null,
+        "end_to_end_exact_match": 0.0
+      },
+      "polycr": {
+        "n": 12,
+        "n_molecular": 12,
+        "outcome_token_hit_rate": 1.0,
+        "same_line_entry_outcome_rate": 0.3333,
+        "canonical_smiles_recovery_rate": 0.0,
+        "end_to_end_exact_match": 0.0
+      },
+      "disulf1993": {
+        "n": 6,
+        "n_molecular": 0,
+        "outcome_token_hit_rate": 1.0,
+        "same_line_entry_outcome_rate": 0.6667,
+        "canonical_smiles_recovery_rate": null,
+        "end_to_end_exact_match": 0.6667
+      }
+    },
+    "sample_raw_ocr_excerpts": {
+      "crops/podraza_92.png": "tych badań przedstawiają schemat 93 i tabela 12.\nX\nCN A\n8 Y\nCN s\nCN B\n| Schemat 93\nTabela 12\n\"Lp  Azulen Z _ Nuklecil X , Y , R _ Produkt Wyd. (%)\n1 70  GłyS03 95 CN H Ph s -\n2 70 _ CwFoSO3 97 CN CH; Ph A (98) 78\n3 70 C4FoSO3 2 CI H SO;NMe, s.” -\n4 117 F 95 CN H Ph s. -\n5 117 F 97 CN CH; Ph A (98) 80\n6 117 F 2 CI H SO,NMe> s.” -\n7 111 CI 95 CN H Ph s. 3\n8 111 CI 97 CN CH; Ph A (98) 74\n9 111 CI 2 CI H SO;NMe, B*(119) 50\n10 111 CI 2 CI H SO»NMe, B*(119) 15\n1 111 CI 6 4-CICGHO  H CN B*(120) — 18*\n12 111 CI 6 4-CICGHHO  H CN B'(120)  <5\n| a- w reakcji użyłam 5-krotnego nadmiaru zasady, b- w reakcji użyłam zasady w ilości —\ngłachiatnatnioonał 6. adowokałani S90% cukciratu mawciała taż duża iląGż emo dL. nawetaia\n",
+      "crops/phtha_4.png": "Ri\n\nMe ZV / SN\n\nTasiez I, | | \\\n\nROOC7\\/\\_N-Re\n3 /\nMe O\nInhibition of\nplatelet wL:\nNo. Ri Rs Rs aggregation (%) — \"Saect ont\nADP AA EAR®\n(10 pm) (137 um)\n\n6 CH,OH H Et 68 94 tH?\n10 CH,OH H Me 33 98 +\n11 CH,OH H CHMe, 47 98 +.\n12 CH,OH H H 4 11 +\n13 Me H Et 73 90 +\n14 H H Et 30 80 —\n15 CH(OH) Me H Et 57 87 +\n16 C(OH)Me, H Et 5 52 +\n18 CH,CN H Et 65 92 _\n19 CH,NH, H Et 0 3 cd\n20 CH,CH,NH, H Et 13 9 a\n21 CH,CH,OH H Et 31 59 +\n\n22 CH,OH Me Et 10 16 +\na) EAR (edematous arterial reaction) was induced by intravenous administration of 10 ug/kg of adrenaline.\n5) 4H: potent inhibition, ++: moderate inhibition, +: weak inhibition, —: no inhibition.\n\nPlatelet Aggregation Test——The optical density method of Born®) was used to assess the ability of\ntest compounds to inhibit platelet aggregation, as induced by aggregating agents. A silicone-treated cuvette\ncontaining 0.435 ml of the PRP sample was placed in an aggregometer (SIENCO, dual sample aggregation\nmeter, model DP-274E) set at 37° and 1200 rpm",
+      "crops/japan_11.png": "Table 5 Prevention of cracking by immediate postheating\nfor steel 6B and 8B welded without preheating\nwith standard welding condition (170 A, 6 ipm)\nPostheat treatment Crackingt (%)\nSteel | Electrode Start*|Peakt Heating , Secti F\n(sec) emp. ime oot ection ace .\nCC) | (sec)\nNONE 100 100 100\n5H-1 0 0 0\nE 7016\nof Kis 3) 180 600 120 = — _\na OC\n5 H-3 NONE 100 | 100 | 100\n(E 7013) | | 84 13 Oo -\n____|@mmp) | 18 | 90 | 10 3a] 20 0\nNONE “300 | 100 ~ | 106\n8H-1-A | 17 1 0\n8B |\\(E11016G) 0 0 0\n(4mmD)! 20 | 600 | 120 J—7—|-—G—|-5—\n| | 0 0 0\n*) Starting time after the finish of welding\n+t) Maximum temperature of the heat affected zone\nt) Cracks appeared after postheating were located only to\nthe both ends of weld bead\nTable 1 Chemical compositions and.mechanical properties of test steels\nSteel jaate ” ‘| Chemical composition (%) | Yield | Tensile i Redu-\n. hess. Melting treat: — TTT 7 #} strength|strength |/ 4 lofare\ndesig. | Mess treat! ¢ | Si | Ma P | s | Ni | Cr} Cu | Mo| v|B | Ceafice/mm?)(ik",
+      "crops/diuretic_p9p10.png": "Va., 1,4,5,7,8-Pentasubstituted-pyrido[3,4-d]pyridazine\nRi Rs |\nRo N\n|\nN N\nRs .\n2066 Vol. 24 (1976)\nDS R |\nNo. 1 Re Rs Rs=Rs V UnaV’ UxV UvyalUr\n512 H C,H; H NHCH,C,H; 1.04 111 1.08 0.88\n950 H C,H, H x | 1.92\" 2.10\" 1.07 LL. 7L\nNe\n908 H C,H, H x > 1.79\" 1.95\" 0.91 2.13%\n\\—,\n511 H CH, H NO 2.42\" 2 4d 1 54 1 56\nV7 .\n| CH, |\n936 H CoH, HH NO 2.44 2.36% 1.39% 1,72\"\n; Near .\n938 H -< S-a H NO | 2.16*** 2.04\" 1,60\" 1,20\na, \\7 .\nHOY _\n—— —\\\n986 H -< » H NO 114 12 400.99 LI\n=, V7\n“OH ‘\n_\n985 H -< S H NO 1.08 1.10 1.02 1.09\n— \\7 cot\n984 H -<_S-0n H NO 1.84 1,93\" 1.59% 1,22\n. =, \\—7 .\n962 H -< S-0cH, H NO 2, 40*#* 2.20% 1.79% 124\n= - ONLY ‘\n| C,H, CHO, ‘\n_ _\n983 Ho -< S H xO 110 112 1.02 Lu\n— Nee\n_OCH,CH, oo\n982 H -< » H NO Liou 1002)\n— N77\n—} 4N .\n981 H -< \\\\-OCH,C,H, H NO 1.38\" 1.48\" 1,52** 0,99\n— \\ \\—/2\nSON 0 |\n_7 Neg ~\n964 H -< \\-OCH, H NO 1.19 1.28 1.21 1.06\nSF \\—\n|| <-*\n963 H 4! H Name 1.89\" 1,76 1.32 1.35\n\\—.\n(CH,\n_ _\n1045 H -< \\-0H H Nd 1. 66*** 1,85 1.58** 1,08\n— V7\n1047 H -< S-OCH,CHs ",
+      "crops/e64papain_p4.png": "TaBLe TV. INurBiToRy ACTIVITIES OF THE TABLE V. INHIBITORY ACTIVITIES OF THE\nDI-EsTERS OF trans-EPOXYSUCCINIC MONO-ESTERS OF (rans-EPOXYSUCCINIC\nACID AGAINST PAPAIN ACID AGAINST PAPAIN\nBY CLs OOOR FN 2d O00R\nROOC” H R,OOC” NH\nR Dio Relative activity R, Re TDygp Relative activity\n(nmole) to E-64 (nmole) (mole/mole)\n(mole/mole) Tr\n\nSanaa H H 3330 0.01\nHq 3330 0.01 Metyl H 83.5 0.36\nMetyl 899 9.03 Ethyl K 10.5 2.86\nEthyl 207 0.14 Propyl K 3.9 - 7,70\nPropy! 116 9.26 Isopropyl K 3.7 8.10\nIsopropyl 141 0.21 Allyl K 4.4 6.80\nAllyl 80 0.38 Propargyl K 7.0 4,30\nn-Butyl 9.0 3.3 n-Butyl K 1.3 23.10\nt-Buty] 12.5 2.4 n-Amy! K 1.0 30.00\n\n7-Amy! 6.9 4.3 n-Hexyl K 0.9 33.3\n\nn-Hexyl 35 0.86 n-Octyl K 0.7 42.9\n\nn-Octyl 90 0.33 n-Dodecy) K 0.4 75.0\nBenzyl 2.6 11.5 Pheny! H 13.0 2.31\n\nFe 1000 Benzyl K 0.7 42.9\n\nE~64 0.3 100\nOn the other hand, we can easily explain\n"
+    }
+  },
+  "task2_majority_baseline": {
+    "n": 328,
+    "accuracy": 0.5,
+    "balanced_accuracy": 0.5,
+    "macro_f1": 0.3333,
+    "failed_recall": 1.0,
+    "worked_recall": 0.0,
+    "pairwise": {
+      "n_groups": 38,
+      "n_pairs": 1000,
+      "pairwise_cliff_accuracy": 0.0,
+      "macro_group_pairwise_accuracy": 0.0,
+      "exact_group_solve_rate": 0.0
+    }
+  },
+  "task2_rdkit_morgan_knn": {
+    "LOO": {
+      "substrate_only_k1": {
+        "all": {
+          "n": 328,
+          "accuracy": 0.2896,
+          "balanced_accuracy": 0.2896,
+          "macro_f1": 0.2877,
+          "failed_recall": 0.2378,
+          "worked_recall": 0.3415,
+          "pairwise": {
+            "n_groups": 38,
+            "n_pairs": 1000,
+            "pairwise_cliff_accuracy": 0.157,
+            "macro_group_pairwise_accuracy": 0.2057,
+            "exact_group_solve_rate": 0.0526
+          }
+        },
+        "molecular": {
+          "n": 278,
+          "accuracy": 0.3417,
+          "balanced_accuracy": 0.3417,
+          "macro_f1": 0.3393,
+          "failed_recall": 0.2806,
+          "worked_recall": 0.4029,
+          "pairwise": {
+            "n_groups": 30,
+            "n_pairs": 905,
+            "pairwise_cliff_accuracy": 0.1735,
+            "macro_group_pairwise_accuracy": 0.2606,
+            "exact_group_solve_rate": 0.0667
+          }
+        }
+      },
+      "substrate_plus_reagents_k1": {
+        "all": {
+          "n": 328,
+          "accuracy": 0.5457,
+          "balanced_accuracy": 0.5457,
+          "macro_f1": 0.5416,
+          "failed_recall": 0.4512,
+          "worked_recall": 0.6402,
+          "pairwise": {
+            "n_groups": 38,
+            "n_pairs": 1000,
+            "pairwise_cliff_accuracy": 0.457,
+            "macro_group_pairwise_accuracy": 0.3128,
+            "exact_group_solve_rate": 0.0526
+          }
+        },
+        "molecular": {
+          "n": 278,
+          "accuracy": 0.6439,
+          "balanced_accuracy": 0.6439,
+          "macro_f1": 0.6394,
+          "failed_recall": 0.5324,
+          "worked_recall": 0.7554,
+          "pairwise": {
+            "n_groups": 30,
+            "n_pairs": 905,
+            "pairwise_cliff_accuracy": 0.505,
+            "macro_group_pairwise_accuracy": 0.3962,
+            "exact_group_solve_rate": 0.0667
+          }
+        }
+      },
+      "substrate_only_k3": {
+        "all": {
+          "n": 328,
+          "accuracy": 0.2713,
+          "balanced_accuracy": 0.2713,
+          "macro_f1": 0.2639,
+          "failed_recall": 0.1707,
+          "worked_recall": 0.372,
+          "pairwise": {
+            "n_groups": 38,
+            "n_pairs": 1000,
+            "pairwise_cliff_accuracy": 0.121,
+            "macro_group_pairwise_accuracy": 0.1621,
+            "exact_group_solve_rate": 0.0263
+          }
+        },
+        "molecular": {
+          "n": 278,
+          "accuracy": 0.3201,
+          "balanced_accuracy": 0.3201,
+          "macro_f1": 0.3104,
+          "failed_recall": 0.2014,
+          "worked_recall": 0.4388,
+          "pairwise": {
+            "n_groups": 30,
+            "n_pairs": 905,
+            "pairwise_cliff_accuracy": 0.1337,
+            "macro_group_pairwise_accuracy": 0.2054,
+            "exact_group_solve_rate": 0.0333
+          }
+        }
+      },
+      "substrate_plus_reagents_k3": {
+        "all": {
+          "n": 328,
+          "accuracy": 0.5152,
+          "balanced_accuracy": 0.5152,
+          "macro_f1": 0.5103,
+          "failed_recall": 0.4146,
+          "worked_recall": 0.6159,
+          "pairwise": {
+            "n_groups": 38,
+            "n_pairs": 1000,
+            "pairwise_cliff_accuracy": 0.421,
+            "macro_group_pairwise_accuracy": 0.2524,
+            "exact_group_solve_rate": 0.0263
+          }
+        },
+        "molecular": {
+          "n": 278,
+          "accuracy": 0.6079,
+          "balanced_accuracy": 0.6079,
+          "macro_f1": 0.6023,
+          "failed_recall": 0.4892,
+          "worked_recall": 0.7266,
+          "pairwise": {
+            "n_groups": 30,
+            "n_pairs": 905,
+            "pairwise_cliff_accuracy": 0.4652,
+            "macro_group_pairwise_accuracy": 0.3197,
+            "exact_group_solve_rate": 0.0333
+          }
+        }
+      },
+      "substrate_only_k5": {
+        "all": {
+          "n": 328,
+          "accuracy": 0.2561,
+          "balanced_accuracy": 0.2561,
+          "macro_f1": 0.2489,
+          "failed_recall": 0.1585,
+          "worked_recall": 0.3537,
+          "pairwise": {
+            "n_groups": 38,
+            "n_pairs": 1000,
+            "pairwise_cliff_accuracy": 0.106,
+            "macro_group_pairwise_accuracy": 0.1165,
+            "exact_group_solve_rate": 0.0
+          }
+        },
+        "molecular": {
+          "n": 278,
+          "accuracy": 0.3022,
+          "balanced_accuracy": 0.3022,
+          "macro_f1": 0.2928,
+          "failed_recall": 0.1871,
+          "worked_recall": 0.4173,
+          "pairwise": {
+            "n_groups": 30,
+            "n_pairs": 905,
+            "pairwise_cliff_accuracy": 0.1171,
+            "macro_group_pairwise_accuracy": 0.1475,
+            "exact_group_solve_rate": 0.0
+          }
+        }
+      },
+      "substrate_plus_reagents_k5": {
+        "all": {
+          "n": 328,
+          "accuracy": 0.4939,
+          "balanced_accuracy": 0.4939,
+          "macro_f1": 0.4846,
+          "failed_recall": 0.3598,
+          "worked_recall": 0.628,
+          "pairwise": {
+            "n_groups": 38,
+            "n_pairs": 1000,
+            "pairwise_cliff_accuracy": 0.416,
+            "macro_group_pairwise_accuracy": 0.1938,
+            "exact_group_solve_rate": 0.0
+          }
+        },
+        "molecular": {
+          "n": 278,
+          "accuracy": 0.5827,
+          "balanced_accuracy": 0.5827,
+          "macro_f1": 0.572,
+          "failed_recall": 0.4245,
+          "worked_recall": 0.741,
+          "pairwise": {
+            "n_groups": 30,
+            "n_pairs": 905,
+            "pairwise_cliff_accuracy": 0.4597,
+            "macro_group_pairwise_accuracy": 0.2455,
+            "exact_group_solve_rate": 0.0
+          }
+        }
+      }
+    },
+    "LOPGO": {
+      "substrate_only_k1": {
+        "all": {
+          "n": 328,
+          "accuracy": 0.5396,
+          "balanced_accuracy": 0.5396,
+          "macro_f1": 0.5384,
+          "failed_recall": 0.5915,
+          "worked_recall": 0.4878,
+          "pairwise": {
+            "n_groups": 38,
+            "n_pairs": 1000,
+            "pairwise_cliff_accuracy": 0.083,
+            "macro_group_pairwise_accuracy": 0.1119,
+            "exact_group_solve_rate": 0.0263
+          }
+        },
+        "molecular": {
+          "n": 278,
+          "accuracy": 0.5468,
+          "balanced_accuracy": 0.5468,
+          "macro_f1": 0.5464,
+          "failed_recall": 0.518,
+          "worked_recall": 0.5755,
+          "pairwise": {
+            "n_groups": 30,
+            "n_pairs": 905,
+            "pairwise_cliff_accuracy": 0.0917,
+            "macro_group_pairwise_accuracy": 0.1417,
+            "exact_group_solve_rate": 0.0333
+          }
+        }
+      },
+      "substrate_plus_reagents_k1": {
+        "all": {
+          "n": 328,
+          "accuracy": 0.5732,
+          "balanced_accuracy": 0.5732,
+          "macro_f1": 0.5719,
+          "failed_recall": 0.5183,
+          "worked_recall": 0.628,
+          "pairwise": {
+            "n_groups": 38,
+            "n_pairs": 1000,
+            "pairwise_cliff_accuracy": 0.211,
+            "macro_group_pairwise_accuracy": 0.1712,
+            "exact_group_solve_rate": 0.0263
+          }
+        },
+        "molecular": {
+          "n": 278,
+          "accuracy": 0.5863,
+          "balanced_accuracy": 0.5863,
+          "macro_f1": 0.5762,
+          "failed_recall": 0.4317,
+          "worked_recall": 0.741,
+          "pairwise": {
+            "n_groups": 30,
+            "n_pairs": 905,
+            "pairwise_cliff_accuracy": 0.2331,
+            "macro_group_pairwise_accuracy": 0.2169,
+            "exact_group_solve_rate": 0.0333
+          }
+        }
+      },
+      "substrate_only_k3": {
+        "all": {
+          "n": 328,
+          "accuracy": 0.5488,
+          "balanced_accuracy": 0.5488,
+          "macro_f1": 0.5485,
+          "failed_recall": 0.5732,
+          "worked_recall": 0.5244,
+          "pairwise": {
+            "n_groups": 38,
+            "n_pairs": 1000,
+            "pairwise_cliff_accuracy": 0.101,
+            "macro_group_pairwise_accuracy": 0.107,
+            "exact_group_solve_rate": 0.0
+          }
+        },
+        "molecular": {
+          "n": 278,
+          "accuracy": 0.5576,
+          "balanced_accuracy": 0.5576,
+          "macro_f1": 0.5559,
+          "failed_recall": 0.4964,
+          "worked_recall": 0.6187,
+          "pairwise": {
+            "n_groups": 30,
+            "n_pairs": 905,
+            "pairwise_cliff_accuracy": 0.1116,
+            "macro_group_pairwise_accuracy": 0.1355,
+            "exact_group_solve_rate": 0.0
+          }
+        }
+      },
+      "substrate_plus_reagents_k3": {
+        "all": {
+          "n": 328,
+          "accuracy": 0.5274,
+          "balanced_accuracy": 0.5274,
+          "macro_f1": 0.5264,
+          "failed_recall": 0.4817,
+          "worked_recall": 0.5732,
+          "pairwise": {
+            "n_groups": 38,
+            "n_pairs": 1000,
+            "pairwise_cliff_accuracy": 0.143,
+            "macro_group_pairwise_accuracy": 0.1749,
+            "exact_group_solve_rate": 0.0
+          }
+        },
+        "molecular": {
+          "n": 278,
+          "accuracy": 0.5324,
+          "balanced_accuracy": 0.5324,
+          "macro_f1": 0.5225,
+          "failed_recall": 0.3885,
+          "worked_recall": 0.6763,
+          "pairwise": {
+            "n_groups": 30,
+            "n_pairs": 905,
+            "pairwise_cliff_accuracy": 0.158,
+            "macro_group_pairwise_accuracy": 0.2215,
+            "exact_group_solve_rate": 0.0
+          }
+        }
+      },
+      "substrate_only_k5": {
+        "all": {
+          "n": 328,
+          "accuracy": 0.5274,
+          "balanced_accuracy": 0.5274,
+          "macro_f1": 0.5273,
+          "failed_recall": 0.5122,
+          "worked_recall": 0.5427,
+          "pairwise": {
+            "n_groups": 38,
+            "n_pairs": 1000,
+            "pairwise_cliff_accuracy": 0.072,
+            "macro_group_pairwise_accuracy": 0.0861,
+            "exact_group_solve_rate": 0.0
+          }
+        },
+        "molecular": {
+          "n": 278,
+          "accuracy": 0.5324,
+          "balanced_accuracy": 0.5324,
+          "macro_f1": 0.5269,
+          "failed_recall": 0.4245,
+          "worked_recall": 0.6403,
+          "pairwise": {
+            "n_groups": 30,
+            "n_pairs": 905,
+            "pairwise_cliff_accuracy": 0.0796,
+            "macro_group_pairwise_accuracy": 0.1091,
+            "exact_group_solve_rate": 0.0
+          }
+        }
+      },
+      "substrate_plus_reagents_k5": {
+        "all": {
+          "n": 328,
+          "accuracy": 0.5,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.4946,
+          "failed_recall": 0.3963,
+          "worked_recall": 0.6037,
+          "pairwise": {
+            "n_groups": 38,
+            "n_pairs": 1000,
+            "pairwise_cliff_accuracy": 0.13,
+            "macro_group_pairwise_accuracy": 0.1411,
+            "exact_group_solve_rate": 0.0
+          }
+        },
+        "molecular": {
+          "n": 278,
+          "accuracy": 0.5,
+          "balanced_accuracy": 0.5,
+          "macro_f1": 0.4764,
+          "failed_recall": 0.2878,
+          "worked_recall": 0.7122,
+          "pairwise": {
+            "n_groups": 30,
+            "n_pairs": 905,
+            "pairwise_cliff_accuracy": 0.1436,
+            "macro_group_pairwise_accuracy": 0.1788,
+            "exact_group_solve_rate": 0.0
+          }
+        }
+      }
+    },
+    "LOSO": {
+      "substrate_only_k1": {
+        "all": {
+          "n": 328,
+          "accuracy": 0.4695,
+          "balanced_accuracy": 0.4695,
+          "macro_f1": 0.4675,
+          "failed_recall": 0.4085,
+          "worked_recall": 0.5305,
+          "pairwise": {
+            "n_groups": 38,
+            "n_pairs": 1000,
+            "pairwise_cliff_accuracy": 0.034,
+            "macro_group_pairwise_accuracy": 0.0353,
+            "exact_group_solve_rate": 0.0
+          }
+        },
+        "molecular": {
+          "n": 278,
+          "accuracy": 0.464,
+          "balanced_accuracy": 0.464,
+          "macro_f1": 0.4496,
+          "failed_recall": 0.3022,
+          "worked_recall": 0.6259,
+          "pairwise": {
+            "n_groups": 30,
+            "n_pairs": 905,
+            "pairwise_cliff_accuracy": 0.0376,
+            "macro_group_pairwise_accuracy": 0.0447,
+            "exact_group_solve_rate": 0.0
+          }
+        }
+      },
+      "substrate_plus_reagents_k1": {
+        "all": {
+          "n": 328,
+          "accuracy": 0.5091,
+          "balanced_accuracy": 0.5091,
+          "macro_f1": 0.5078,
+          "failed_recall": 0.561,
+          "worked_recall": 0.4573,
+          "pairwise": {
+            "n_groups": 38,
+            "n_pairs": 1000,
+            "pairwise_cliff_accuracy": 0.115,
+            "macro_group_pairwise_accuracy": 0.0856,
+            "exact_group_solve_rate": 0.0
+          }
+        },
+        "molecular": {
+          "n": 278,
+          "accuracy": 0.5108,
+          "balanced_accuracy": 0.5108,
+          "macro_f1": 0.5104,
+          "failed_recall": 0.482,
+          "worked_recall": 0.5396,
+          "pairwise": {
+            "n_groups": 30,
+            "n_pairs": 905,
+            "pairwise_cliff_accuracy": 0.1271,
+            "macro_group_pairwise_accuracy": 0.1084,
+            "exact_group_solve_rate": 0.0
+          }
+        }
+      },
+      "substrate_only_k3": {
+        "all": {
+          "n": 328,
+          "accuracy": 0.4665,
+          "balanced_accuracy": 0.4665,
+          "macro_f1": 0.4643,
+          "failed_recall": 0.4024,
+          "worked_recall": 0.5305,
+          "pairwise": {
+            "n_groups": 38,
+            "n_pairs": 1000,
+            "pairwise_cliff_accuracy": 0.048,
+            "macro_group_pairwise_accuracy": 0.0476,
+            "exact_group_solve_rate": 0.0
+          }
+        },
+        "molecular": {
+          "n": 278,
+          "accuracy": 0.4604,
+          "balanced_accuracy": 0.4604,
+          "macro_f1": 0.4452,
+          "failed_recall": 0.295,
+          "worked_recall": 0.6259,
+          "pairwise": {
+            "n_groups": 30,
+            "n_pairs": 905,
+            "pairwise_cliff_accuracy": 0.053,
+            "macro_group_pairwise_accuracy": 0.0603,
+            "exact_group_solve_rate": 0.0
+          }
+        }
+      },
+      "substrate_plus_reagents_k3": {
+        "all": {
+          "n": 328,
+          "accuracy": 0.5183,
+          "balanced_accuracy": 0.5183,
+          "macro_f1": 0.5183,
+          "failed_recall": 0.5244,
+          "worked_recall": 0.5122,
+          "pairwise": {
+            "n_groups": 38,
+            "n_pairs": 1000,
+            "pairwise_cliff_accuracy": 0.137,
+            "macro_group_pairwise_accuracy": 0.1039,
+            "exact_group_solve_rate": 0.0
+          }
+        },
+        "molecular": {
+          "n": 278,
+          "accuracy": 0.5216,
+          "balanced_accuracy": 0.5216,
+          "macro_f1": 0.5183,
+          "failed_recall": 0.4388,
+          "worked_recall": 0.6043,
+          "pairwise": {
+            "n_groups": 30,
+            "n_pairs": 905,
+            "pairwise_cliff_accuracy": 0.1514,
+            "macro_group_pairwise_accuracy": 0.1316,
+            "exact_group_solve_rate": 0.0
+          }
+        }
+      },
+      "substrate_only_k5": {
+        "all": {
+          "n": 328,
+          "accuracy": 0.4817,
+          "balanced_accuracy": 0.4817,
+          "macro_f1": 0.4784,
+          "failed_recall": 0.4024,
+          "worked_recall": 0.561,
+          "pairwise": {
+            "n_groups": 38,
+            "n_pairs": 1000,
+            "pairwise_cliff_accuracy": 0.048,
+            "macro_group_pairwise_accuracy": 0.0465,
+            "exact_group_solve_rate": 0.0
+          }
+        },
+        "molecular": {
+          "n": 278,
+          "accuracy": 0.4784,
+          "balanced_accuracy": 0.4784,
+          "macro_f1": 0.4603,
+          "failed_recall": 0.295,
+          "worked_recall": 0.6619,
+          "pairwise": {
+            "n_groups": 30,
+            "n_pairs": 905,
+            "pairwise_cliff_accuracy": 0.053,
+            "macro_group_pairwise_accuracy": 0.0589,
+            "exact_group_solve_rate": 0.0
+          }
+        }
+      },
+      "substrate_plus_reagents_k5": {
+        "all": {
+          "n": 328,
+          "accuracy": 0.5244,
+          "balanced_accuracy": 0.5244,
+          "macro_f1": 0.5243,
+          "failed_recall": 0.5366,
+          "worked_recall": 0.5122,
+          "pairwise": {
+            "n_groups": 38,
+            "n_pairs": 1000,
+            "pairwise_cliff_accuracy": 0.18,
+            "macro_group_pairwise_accuracy": 0.0885,
+            "exact_group_solve_rate": 0.0
+          }
+        },
+        "molecular": {
+          "n": 278,
+          "accuracy": 0.5288,
+          "balanced_accuracy": 0.5288,
+          "macro_f1": 0.5261,
+          "failed_recall": 0.4532,
+          "worked_recall": 0.6043,
+          "pairwise": {
+            "n_groups": 30,
+            "n_pairs": 905,
+            "pairwise_cliff_accuracy": 0.1989,
+            "macro_group_pairwise_accuracy": 0.1121,
+            "exact_group_solve_rate": 0.0
+          }
+        }
+      }
+    }
+  },
+  "task2_text_tfidf_knn": {
+    "LOO_k3": {
+      "n": 328,
+      "accuracy": 0.5427,
+      "balanced_accuracy": 0.5427,
+      "macro_f1": 0.5383,
+      "failed_recall": 0.4451,
+      "worked_recall": 0.6402,
+      "pairwise": {
+        "n_groups": 38,
+        "n_pairs": 1000,
+        "pairwise_cliff_accuracy": 0.375,
+        "macro_group_pairwise_accuracy": 0.2382,
+        "exact_group_solve_rate": 0.0263
+      }
+    },
+    "LOPGO_k3": {
+      "n": 328,
+      "accuracy": 0.5061,
+      "balanced_accuracy": 0.5061,
+      "macro_f1": 0.4839,
+      "failed_recall": 0.2988,
+      "worked_recall": 0.7134,
+      "pairwise": {
+        "n_groups": 38,
+        "n_pairs": 1000,
+        "pairwise_cliff_accuracy": 0.146,
+        "macro_group_pairwise_accuracy": 0.1129,
+        "exact_group_solve_rate": 0.0
+      }
+    },
+    "LOSO_k3": {
+      "n": 328,
+      "accuracy": 0.4787,
+      "balanced_accuracy": 0.4787,
+      "macro_f1": 0.4733,
+      "failed_recall": 0.378,
+      "worked_recall": 0.5793,
+      "pairwise": {
+        "n_groups": 38,
+        "n_pairs": 1000,
+        "pairwise_cliff_accuracy": 0.031,
+        "macro_group_pairwise_accuracy": 0.026,
+        "exact_group_solve_rate": 0.0
+      }
+    }
+  },
+  "task2_l2_logreg": {
+    "LOO": {
+      "n": 328,
+      "accuracy": 0.4665,
+      "balanced_accuracy": 0.4665,
+      "macro_f1": 0.4663,
+      "failed_recall": 0.4512,
+      "worked_recall": 0.4817,
+      "pairwise": {
+        "n_groups": 38,
+        "n_pairs": 1000,
+        "pairwise_cliff_accuracy": 0.407,
+        "macro_group_pairwise_accuracy": 0.2083,
+        "exact_group_solve_rate": 0.0263
+      }
+    },
+    "LOPGO": {
+      "n": 328,
+      "accuracy": 0.5091,
+      "balanced_accuracy": 0.5091,
+      "macro_f1": 0.5086,
+      "failed_recall": 0.5427,
+      "worked_recall": 0.4756,
+      "pairwise": {
+        "n_groups": 38,
+        "n_pairs": 1000,
+        "pairwise_cliff_accuracy": 0.174,
+        "macro_group_pairwise_accuracy": 0.159,
+        "exact_group_solve_rate": 0.0
+      }
+    },
+    "LOSO": {
+      "n": 328,
+      "accuracy": 0.4756,
+      "balanced_accuracy": 0.4756,
+      "macro_f1": 0.4145,
+      "failed_recall": 0.7988,
+      "worked_recall": 0.1524,
+      "pairwise": {
+        "n_groups": 38,
+        "n_pairs": 1000,
+        "pairwise_cliff_accuracy": 0.074,
+        "macro_group_pairwise_accuracy": 0.1067,
+        "exact_group_solve_rate": 0.0526
+      }
+    }
+  }
+}
